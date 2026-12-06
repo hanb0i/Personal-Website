@@ -143,7 +143,11 @@ document.addEventListener('DOMContentLoaded', () => {
             .sort((a, b) => new Date(b.timestamp) - new Date(a.timestamp));
 
         feedContainer.innerHTML = '';
-        
+        if (!posts.length) {
+            feedContainer.innerHTML = '<p class="empty-note">no posts yet.</p>';
+            return;
+        }
+
         let currentMonthYear = "";
         posts.forEach(post => {
             const postDate = new Date(post.timestamp);

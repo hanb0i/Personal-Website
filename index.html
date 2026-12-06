@@ -1,211 +1,80 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hanbo Song</title>
+    <title>hanbo song</title>
+    <meta name="description" content="Hanbo Song: physics, computer science, mathematics, and cybersecurity. Host of Hack Club's AMA series.">
     <link rel="icon" type="image/jpeg" href="Images/favicon.jpg">
-    <link rel="stylesheet" href="style.css?v=2">
+    <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+    <link rel="stylesheet" href="style.css?v=4">
+    <script src="theme.js" defer></script>
 </head>
 
 <body>
-    <nav class="animate-in delay-1">
-        <div class="nav-content">
-            <ul>
-                <li><a href="blog.html">Blog</a></li>
-                <li><a href="#interviews">Interviews</a></li>
-                <!-- <li><a href="#gallery">Gallery</a></li> -->
-                <li><a href="#contact">Contact Me</a></li>
-            </ul>
-        </div>
-    </nav>
-
     <main>
-        <!-- Hero -->
-        <section class="hero animate-in delay-2" id="top">
-            <h1>Hanbo Song</h1>
-            <p class="hero-desc">I research a wide variety of topics in the realm of physics, computer science, and
-                mathematics. Currently, I'm inspired by the intersection between the three, primarily in scientific
-                machine learning. I also host Hack Club's AMA series.</p>
-        </section>
+        <h1>hanbo song</h1>
+        <p>i research a wide variety of topics in physics, computer science, and mathematics, and spend a lot of
+            time on cybersecurity. currently, i'm inspired by the intersection of the three, primarily in
+            scientific machine learning. i also host
+            <a href="https://www.youtube.com/@hackclubama" target="_blank" rel="noopener">hack club's ama series</a>.</p>
 
-        <!-- Interviews -->
-        <section id="interviews" class="animate-in delay-3">
-            <h2 class="section-title">Interviews</h2>
+        <h2>interviews</h2>
+        <ul class="list">
+            <li><a href="https://www.youtube.com/watch?v=MhPXGiFJaK4" target="_blank" rel="noopener">tim o'reilly</a><span class="sub">founder of o'reilly media, on publishing, ai, and doing meaningful work</span></li>
+            <li><a href="https://www.youtube.com/watch?v=0SZIb7sJC-A" target="_blank" rel="noopener">buck shlegeris</a><span class="sub">ceo of redwood research, on ai control and safety</span></li>
+            <li><a href="https://www.youtube.com/watch?v=hDqPVHT3Sq0" target="_blank" rel="noopener">arthur conmy</a><span class="sub">google deepmind, on mechanistic interpretability and sparse autoencoders</span></li>
+            <li><a href="https://www.youtube.com/watch?v=1-8D0-HKxus" target="_blank" rel="noopener">armando solar-lezama</a><span class="sub">on program synthesis and neuro-symbolic programming</span></li>
+            <li><a href="https://www.youtube.com/watch?v=hXNw6vDtojs" target="_blank" rel="noopener">ilan strauss</a><span class="sub">on the economics of ai, competition, and labor</span></li>
+            <li><a href="https://www.youtube.com/watch?v=MaNFxkM_dzI" target="_blank" rel="noopener">michael littman</a><span class="sub">brown professor, on ai in education and work</span></li>
+            <li><a href="https://www.youtube.com/watch?v=fKBKGRyLXaM" target="_blank" rel="noopener">karen livescu</a><span class="sub">on speech, language, and multimodal learning</span></li>
+        </ul>
 
-            <div class="interview-list">
-                <!-- Tim O'Reilly -->
-                <div class="interview-card">
-                    <div class="interview-media">
-                        <iframe src="https://www.youtube.com/embed/MhPXGiFJaK4" title="Tim O'Reilly" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                    </div>
-                    <div class="interview-text">
-                        <h3><a href="https://www.youtube.com/watch?v=MhPXGiFJaK4" target="_blank">Tim O'Reilly</a></h3>
-                        <p>In this AMA, Tim O'Reilly, founder of O'Reilly Media, shares his journey from a tech writer
-                            to a leading figure in publishing and technology. He discusses the evolution of his company,
-                            the impact of AI on society, and the importance of ethical considerations in technology
-                            development. O'Reilly emphasizes the need for entrepreneurs to focus on meaningful work
-                            rather than just financial gain, and he introduces the AI Disclosures Project aimed at
-                            promoting transparency in AI technologies.</p>
-                    </div>
-                </div>
+        <h2>writing</h2>
+        <ul class="list" id="latestPosts"></ul>
 
-                <!-- Buck Shlegeris -->
-                <div class="interview-card">
-                    <div class="interview-media">
-                        <iframe src="https://www.youtube.com/embed/0SZIb7sJC-A" title="Buck Shlegeris" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                    </div>
-                    <div class="interview-text">
-                        <h3><a href="https://www.youtube.com/watch?v=0SZIb7sJC-A" target="_blank">Buck Shlegeris</a>
-                        </h3>
-                        <p>In this AMA, Buck discusses his work as CEO of Redwood Research on AI control and safety. He
-                            emphasizes the importance of understanding AI's potential to misalign with human interests
-                            and the need for effective control strategies. The discussion also touches on the role of
-                            interpretability in AI, the societal implications of AI advancements, and the
-                            responsibilities of AI companies in mitigating risks.</p>
-                    </div>
-                </div>
-
-                <!-- Arthur Conmy -->
-                <div class="interview-card">
-                    <div class="interview-media">
-                        <iframe src="https://www.youtube.com/embed/hDqPVHT3Sq0" title="Arthur Conmy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                    </div>
-                    <div class="interview-text">
-                        <h3><a href="https://www.youtube.com/watch?v=hDqPVHT3Sq0" target="_blank">Arthur Conmy</a></h3>
-                        <p>In this episode, I hosted an Ask-Me-Anything with over 100 RSVPs. Our guest, Arthur Conmy, is
-                            a leading AI safety researcher at Google DeepMind and the University of Cambridge, known for
-                            pioneering automated circuit discovery and training over 400 sparse autoencoders for Gemma
-                            Scope. Whether you're new to AI or deeply into mechanistic interpretability, come learn how
-                            he's helping lift the lid on black-box LLMs.</p>
-                    </div>
-                </div>
-
-                <!-- Armando Solar-Lezama -->
-                <div class="interview-card">
-                    <div class="interview-media">
-                        <iframe src="https://www.youtube.com/embed/1-8D0-HKxus" title="Armando Solar-Lezama" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                    </div>
-                    <div class="interview-text">
-                        <h3><a href="https://www.youtube.com/watch?v=1-8D0-HKxus" target="_blank">Armando
-                                Solar-Lezama</a></h3>
-                        <p>In this AMA, Professor Armando Solar-Lezama discusses the concept of program synthesis, its
-                            evolution, and its intersection with AI and deep learning. He emphasizes the importance of
-                            collaboration between machines and developers, the role of formal guarantees in program
-                            synthesis, and the potential of neuro-symbolic programming in scientific discovery. The
-                            discussion also touches on the challenges of AI safety and the unique contributions of
-                            academia to the field of AI research.</p>
-                    </div>
-                </div>
-
-                <!-- Dr. Ilan Strauss -->
-                <div class="interview-card">
-                    <div class="interview-media">
-                        <iframe src="https://www.youtube.com/embed/hXNw6vDtojs" title="Dr. Ilan Strauss" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                    </div>
-                    <div class="interview-text">
-                        <h3><a href="https://www.youtube.com/watch?v=hXNw6vDtojs" target="_blank">Dr. Ilan Strauss</a>
-                        </h3>
-                        <p>In this AMA, Dr. Ilan Strauss discusses the economic implications of artificial intelligence,
-                            focusing on market structures, protocols for competition, and the evaluation of AI systems.
-                            He explores the potential impacts of AI on employment, taxation policies, and the
-                            contrasting economic models of China and the United States. The discussion also touches on
-                            the concept of degrowth and the future of AI in society, emphasizing the need for proactive
-                            measures to ensure equitable outcomes in an increasingly automated world.</p>
-                    </div>
-                </div>
-
-                <!-- Prof. Michael Littman -->
-                <div class="interview-card">
-                    <div class="interview-media">
-                        <iframe src="https://www.youtube.com/embed/MaNFxkM_dzI" title="Prof. Michael Littman" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                    </div>
-                    <div class="interview-text">
-                        <h3><a href="https://www.youtube.com/watch?v=MaNFxkM_dzI" target="_blank">Prof. Michael
-                                Littman</a></h3>
-                        <p>In this AMA, Brown Professor Michael L. Littman, pioneer in machine learning and
-                            reinforcement learning, discusses his encounters with AI usage and its effects on the
-                            education of students, productivity of workers, and development of core fundamental skills.
-                            Through wonderful personal stories, references to various studies, and opinions of other
-                            educators, he paints a comprehensive picture of where we stand in terms of AI risks.</p>
-                    </div>
-                </div>
-
-                <!-- Professor Karen Livescu -->
-                <div class="interview-card">
-                    <div class="interview-media">
-                        <iframe src="https://www.youtube.com/embed/fKBKGRyLXaM" title="Professor Karen Livescu" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                    </div>
-                    <div class="interview-text">
-                        <h3><a href="https://www.youtube.com/watch?v=fKBKGRyLXaM" target="_blank">Professor Karen
-                                Livescu</a></h3>
-                        <p>In this AMA, Professor Karen Livescu discusses her research in speech and language
-                            processing, focusing on multimodal representation learning across spoken, written, and
-                            signed languages. She explores efforts to make AI language models more universal and
-                            capable. The discussion dives into challenges in multimodal learning, the importance of
-                            inclusivity in AI design, and the future of speech technology. There is key emphasis on
-                            collaboration, data efficiency, and ethical considerations in developing systems that bridge
-                            human communication and machine understanding.</p>
-                    </div>
-                </div>
-            </div>
-            <div style="display: flex; justify-content: center; margin-top: 3rem;">
-                <div class="channel-header-mini" style="margin-bottom: 0;">
-                    <img src="Images/channel_image.jpg" alt="HackClub AMA">
-                    <a href="https://www.youtube.com/@hackclubama" target="_blank">HackClubAMA</a>
-                </div>
-            </div>
-            <div class="interviews-cta">
-                <a href="https://cal.com/hanbosong" class="cta-btn">Schedule a meeting</a>
-            </div>
-        </section>
-
-        <!-- [ARCHIVED] Gallery section hidden from users but visible to devs -->
-        <!--
-        <section id="gallery" class="animate-in delay-4">
-            <h2 class="section-title">Gallery</h2>
-            <a href="dna_replication.html" class="project-card">
-                <div class="project-thumbnail">
-                    <img src="Images/IMG_5278.jpeg" alt="DNA Replication Model">
-                </div>
-                <div class="project-info">
-                    <h3>DNA Replication Model</h3>
-                    <p>A model of DNA replication and its components.</p>
-                </div>
-            </a>
-        </section>
-        -->
-
-        <!-- Contact -->
-        <section id="contact" class="animate-in delay-4">
-            <h2 class="section-title">Contact Me</h2>
-            <div class="social-links">
-                <a href="mailto:me@hanbosong.com" title="Email">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path
-                            d="M1.5 8.67v8.58a3 3 0 003 3h15a3 3 0 003-3V8.67l-8.928 5.493a3 3 0 01-3.144 0L1.5 8.67z" />
-                        <path
-                            d="M22.5 6.908V6.75a3 3 0 00-3-3h-15a3 3 0 00-3 3v.158l9.714 5.978a1.5 1.5 0 001.572 0L22.5 6.908z" />
-                    </svg>
-                </a>
-                <a href="https://www.linkedin.com/in/hanbosong/" target="_blank" title="LinkedIn">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path
-                            d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.3 6.5a1.78 1.78 0 01-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0013 14.19V19h-3v-9h2.9v1.3a3.11 3.11 0 012.7-1.4c1.55 0 3.36.86 3.36 3.66z">
-                        </path>
-                    </svg>
-                </a>
-                <a href="https://x.com/hanb0i" target="_blank" title="X (Twitter)">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path
-                            d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z">
-                        </path>
-                    </svg>
-                </a>
-            </div>
-        </section>
+        <h2>elsewhere</h2>
+        <ul class="links">
+            <li><a href="mailto:me@hanbosong.com">email</a></li>
+            <li><a href="https://www.linkedin.com/in/hanbosong/" target="_blank" rel="noopener">linkedin</a></li>
+            <li><a href="https://x.com/hanb0i" target="_blank" rel="noopener">x.com</a></li>
+            <li><a href="https://www.youtube.com/@hackclubama" target="_blank" rel="noopener">youtube</a></li>
+            <li><a href="https://cal.com/hanbosong" target="_blank" rel="noopener">book a chat</a></li>
+            <li><button type="button" class="theme-toggle"><span class="t-dark">dark</span>/<span class="t-light">light</span></button></li>
+        </ul>
     </main>
+
+    <script src="blog_data.js"></script>
+    <script>
+        (function () {
+            const list = document.getElementById('latestPosts');
+            const posts = (typeof STATIC_BLOG_POSTS !== 'undefined' ? STATIC_BLOG_POSTS : [])
+                .slice()
+                .sort((a, b) => new Date(b.timestamp) - new Date(a.timestamp))
+                .slice(0, 5);
+            if (!posts.length) {
+                list.innerHTML = '<li class="sub">coming soon.</li>';
+                return;
+            }
+            posts.forEach(post => {
+                const li = document.createElement('li');
+                const a = document.createElement('a');
+                a.href = `post.html?id=${post.id}`;
+                const tmp = document.createElement('div');
+                tmp.innerHTML = post.title || post.content || 'untitled';
+                a.textContent = (tmp.textContent || 'untitled').trim().slice(0, 90).toLowerCase();
+                const date = document.createElement('span');
+                date.className = 'sub';
+                date.textContent = new Date(post.timestamp).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }).toLowerCase();
+                li.append(a, date);
+                list.appendChild(li);
+            });
+            const more = document.createElement('li');
+            more.innerHTML = '<a href="blog.html">all posts &rarr;</a>';
+            list.appendChild(more);
+        })();
+    </script>
 </body>
 
 </html>

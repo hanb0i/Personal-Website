@@ -1,28 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Post - Hanbo Song</title>
+    <title>hanbo song</title>
     <link rel="icon" type="image/jpeg" href="Images/favicon.jpg">
-    <link rel="stylesheet" href="style.css?v=2">
+    <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+    <link rel="stylesheet" href="style.css?v=4">
+    <script src="theme.js" defer></script>
     <script src="blog_data.js"></script>
 </head>
 
 <body>
     <header>
-        <nav class="animate-in delay-1">
-            <div class="nav-content">
-                <ul>
-                    <li><a href="blog.html">Blog</a></li>
-                    <li><a href="index.html#interviews">Interviews</a></li>
-                    <!-- <li><a href="index.html#gallery">Gallery</a></li> -->
-                    <li><a href="index.html#contact">Contact Me</a></li>
-                </ul>
-            </div>
-        </nav>
         <div class="blog-container single-post-container animate-in delay-2">
+            <div class="topbar">
+                <a href="blog.html">&larr; blog</a>
+                <button type="button" class="theme-toggle"><span class="t-dark">dark</span>/<span class="t-light">light</span></button>
+            </div>
             <div id="singlePostContent">
                 <!-- Post content injected here -->
             </div>
