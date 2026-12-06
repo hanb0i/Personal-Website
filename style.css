@@ -502,3 +502,15 @@ a:hover {
 .facts li + li {
   margin-top: 0.2rem;
 }
+
+/* homepage: name on the left, dark/light toggle at the column's top-right */
+.home-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.home-head .theme-toggle {
+  font-size: 0.95rem;
+}
