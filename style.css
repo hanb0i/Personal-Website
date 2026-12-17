@@ -9,6 +9,7 @@
   --line: rgba(255, 255, 255, 0.12);
   --link-line: rgba(255, 255, 255, 0.3);
   --icon-filter: invert(1);
+  --princeton: #f58025;
   color-scheme: dark;
 }
 
@@ -19,6 +20,7 @@
   --line: rgba(0, 0, 0, 0.1);
   --link-line: rgba(0, 0, 0, 0.28);
   --icon-filter: none;
+  --princeton: #e77500;
   color-scheme: light;
 }
 
@@ -513,4 +515,21 @@ a:hover {
 
 .home-head .theme-toggle {
   font-size: 0.95rem;
+}
+
+/* school name with inline logo */
+.school {
+  white-space: nowrap;
+}
+
+.princeton {
+  color: var(--princeton);
+}
+
+.school svg {
+  display: inline-block;
+  height: 0.9em;
+  width: auto;
+  margin-left: 0.15em;
+  vertical-align: -0.1em;
 }
